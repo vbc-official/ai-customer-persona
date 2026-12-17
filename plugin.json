@@ -1,0 +1,18 @@
+{
+  "name": "ai-customer-persona",
+  "displayName": "AI Customer Persona - Build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps | Phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-customer-persona",
+  "homepage": "https://github.com/vbc-official/ai-customer-persona",
+  "description": "Build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps. Phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm. Target: Product & Marketing Teams / Đội sản phẩm, Marketing.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Defining Ideal Customer Profiles (ICP) and buyer personas for a new product, GTM launch, or market expansion",
+    "Translating raw customer interviews, reviews, or support tickets into structured JTBD insights",
+    "Aligning product, sales, and marketing teams around real objections, buying criteria, and messaging hooks"
+  ]
+}
