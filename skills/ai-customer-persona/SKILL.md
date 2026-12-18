@@ -1,14 +1,7 @@
 ---
 name: ai-customer-persona
-description: "Build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps. / Phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm."
-metadata:
-  title: "AI Customer Persona"
-  group: "Global Bilingual"
-  target_users: "Product & Marketing Teams / Đội sản phẩm, Marketing"
-  menu_categories:
-    - "Marketing"
-    - "Business"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Customer Persona: Build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps. / Phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm.
 ---
 
 # AI Customer Persona
