@@ -1,7 +1,7 @@
 ---
 name: ai-customer-persona
 description: >-
-  Use when applying AI Customer Persona: Build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps. / Phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm.
+  Use when you need to build research-backed buyer personas, Jobs-to-be-Done profiles, and empathy maps | Kích hoạt khi cần phác họa chân dung khách hàng mục tiêu, động lực mua hàng và bản đồ thấu cảm.
 ---
 
 # AI Customer Persona
